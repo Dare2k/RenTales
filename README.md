@@ -68,4 +68,26 @@ Download latest Setup for fresh install or Download single update file
 extreact update and move to main folder 
 click update. then Y
 
-RenTales is free. If you enjoy it, you can support it with the Donate button.
+
+- Update 2.5 
+I've added Tales for Kids in RenTales 2.5. Press Kids on the top bar, tick the books your child may read, then press Start Tales for Kids.
+
+Fun to read: big rounded text, the part being read lit up in yellow, big coloured buttons and a "Well done!" at the end of a chapter.
+Bad words: they show as ⭐ and aren't spoken. Your book file isn't changed.
+Safe background: a calm sky, sun and green hills.
+Calm narrator: a gentle British woman's voice (Emma), reading a little slower.
+Child lock: only ticked books show. Adding books, web pages, Kindle, Donate, Settings and Ren are hidden. Grown-ups asks a times-table sum before you can leave.
+
+Please check before your child uses it
+
+Choose books yourself: hiding swear words doesn't make a grown-up story suitable. It can't spot violence or adult themes, and a word could slip past the list.
+It locks RenTales only: your child can still close it and use the rest of the computer.
+Words aren't simplified: I made the text bigger and friendlier, but left the story as written. If you want hard words rewritten for young readers, I can add that next.
+
+
+
+
+- RenTales is free. If you enjoy it, you can support it with the Donate button.
+
+
+
