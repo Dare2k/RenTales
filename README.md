@@ -4,7 +4,7 @@ RenTales: your books, read aloud on your own PC  No credits. No per-word fees. N
 Contact Email Renguides@gmail.com
 
 Update 1.2 US tidy, word count and donate button to the desktop app
-Update 1.3 I've added ⬇ Save MP3 as version 1.2, with three choices:
+Update 1.3 I've added ⬇ Save MP3, with three choices:
 
 What I've listened to: the passages you've played to the end since opening the book, in the order you first heard them. Repeats are saved once.
 This chapter: the whole chapter, even if you haven't played it.
