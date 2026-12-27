@@ -41,3 +41,31 @@ Book club: in 🔖 Bookmarks, press Share notes and send the file to friends, wh
 Achievements: badges appear at the top of the Bookshelf.
 Bedtime mode: press 🌙 to dim the screen and slow the voice. It fades out after 20 minutes.
 Daily goal: a ring beside the word count fills as you listen. Set your minutes in Settings.
+RenTales has a fresh, cleaner design.
+
+
+- 1.7 to 2.3 Bug fixes 
+
+
+- RenTales 2.4: a whole new look
+## New look
+- New dark design with a single top bar, with an icon and name on every button
+- The passage being read is large and bright, and the rest fades back
+- Chapter box now sits under the RenTales logo
+- Smaller, see-through player at the bottom
+- New progress bar showing how far through the chapter you are and the time left
+- Character names down the side, with the speaker highlighted in gold
+- Library has a large "Continue listening" card and colourful book covers
+- The window opens larger
+
+## New features
+- Splash screen that loads the voice while RenTales starts
+- "Remove all actors" button in the Actors panel
+- "Web page" button for reading a web page or Google Docs link
+
+## How to update
+Download latest Setup for fresh install or Download single update file 
+extreact update and move to main folder 
+click update. then Y
+
+RenTales is free. If you enjoy it, you can support it with the Donate button.
