@@ -31,3 +31,13 @@ Background ambience: in ⚙ Settings, choose your own rain, fireplace or café r
 Send to phone: in Save MP3, press 📱 Send to phone, choose your MP3 folder and scan the code. If Windows asks, allow access on private networks only.
 Proof-listening: press 🚩 Flag or F, then open Bookmarks and choose List flagged lines to copy them.
 Cast files: Save cast file and Load cast file are in 🎭 Actors.
+
+- Update 1.6 
+I've added six of them as version 1.6:
+
+Tap a word: right-click a word to hear it slowly and see its meaning. Meanings need the Producer.
+Scene moods: a soft glow around the page follows words such as fire, storm, forest or night. You can turn it off in ⚙ Settings.
+Book club: in 🔖 Bookmarks, press Share notes and send the file to friends, who choose Add a friend's notes. They need the same book.
+Achievements: badges appear at the top of the Bookshelf.
+Bedtime mode: press 🌙 to dim the screen and slow the voice. It fades out after 20 minutes.
+Daily goal: a ring beside the word count fills as you listen. Set your minutes in Settings.
