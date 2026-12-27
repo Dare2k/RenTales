@@ -1,6 +1,8 @@
 # RenTales
 RenTales: your books, read aloud on your own PC  No credits. No per-word fees. No monthly bill.  RenTales turns the books you own into spoken stories. Open a book, pick a narrator, cast your characters and press Play.  
 
+Contact Email Renguides@gmail.com
+
 Update 1.2 US tidy, word count and donate button to the desktop app
 Update 1.3 I've added ⬇ Save MP3 as version 1.2, with three choices:
 
