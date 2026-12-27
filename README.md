@@ -11,3 +11,12 @@ This chapter: the whole chapter, even if you haven't played it.
 Whole book: a folder with one numbered MP3 per chapter.
 
 It uses your narrator, actors, speed and pauses. Pick where to save it, then copy the files to your phone. A whole book can take a long time, so keep RenTales open and watch the progress at the bottom.
+Update 1.4 
+Check and repair: in ⚙ Settings. It tests the voices, Producer and English checker, and puts a Fix button beside anything broken.
+Bookmarks and notes: press 🔖 Bookmarks, or the B key to save your spot.
+Settings window: text, spacing, theme, tidy, Delivery and Credits have moved in there.
+Feedback: opens a new report on your GitHub page. Testers need a free GitHub account.
+📚 Bookshelf: your books with covers and a progress bar. Books without a cover get a gold one with their initials. Click one to carry on.
+Read a web page: paste a link into the box at the top and press Import. It strips most menus and clutter, but some sites, especially ones needing a sign-in, won't work.
+Dyslexia-friendly view: tick it in ⚙ Settings for a clearer font, wider spacing and a reading ruler that follows your mouse.
+Listening stats: at the top of the bookshelf, showing today, this week, all time, your day streak and books finished. Counting starts from this version.
