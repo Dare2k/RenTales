@@ -100,6 +100,19 @@ When a chapter finishes in kids mode, it asks "Want to answer three questions?" 
 A wrong answer just gets "Have another go", and Read to me reads the question aloud.
 With the Producer set up, the AI asks about what happened in the story. Without it, you get simpler "which word is missing?" questions.
 
+2.7
+Voice packs To use it: press Settings, then Add-ons, then Install on a pack. Press ▶ to hear a voice.
+
+
+More American    12 voices
+More British Alice, Lily, Daniel, Lewis
+Christmas Santa
+
+World accents     10 speakers, including Australian, South African and Indian
+
+European accents (experimental)    7 voices
+Extra storytellers    Cori, Kristin, Norman
+
 ## How to update
 Download latest Setup for fresh install or Download single update file 
 extreact update and move to main folder 
