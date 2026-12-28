@@ -84,10 +84,28 @@ Social clips: highlight a quote, then open Studio → Make a video. It makes a t
 Book trailers: in the same place, choose Book trailer and type one line per row. Books without a built-in cover need you to choose a picture.
 Sticker chart: in kids mode, finishing a story wins a sticker, up to one per story per day. Tap Stickers to see them.
 
+
+- 2.6 .1 
+Overnight queue
+
+Press Save MP3, then Overnight queue.
+Add books from your bookshelf or from files.
+Press Choose a folder and start.
+
+Each book gets its own folder, with one MP3 per chapter, using your current narrator and speed and that book's actors. It stops Windows dozing off on its own. If you press Stop, start again with the same folder and it skips the finished chapters.
+
+Story quiz for kids
+
+When a chapter finishes in kids mode, it asks "Want to answer three questions?" There's also a Quiz button.
+A wrong answer just gets "Have another go", and Read to me reads the question aloud.
+With the Producer set up, the AI asks about what happened in the story. Without it, you get simpler "which word is missing?" questions.
+
 ## How to update
 Download latest Setup for fresh install or Download single update file 
 extreact update and move to main folder 
 click update. then Y
+
+
 
 - RenTales is free. If you enjoy it, you can support it with the Donate button.
 
