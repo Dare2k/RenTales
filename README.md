@@ -63,12 +63,6 @@ RenTales has a fresh, cleaner design.
 - "Remove all actors" button in the Actors panel
 - "Web page" button for reading a web page or Google Docs link
 
-## How to update
-Download latest Setup for fresh install or Download single update file 
-extreact update and move to main folder 
-click update. then Y
-
-
 - Update 2.5 
 I've added Tales for Kids in RenTales 2.5. Press Kids on the top bar, tick the books your child may read, then press Start Tales for Kids.
 
@@ -84,8 +78,16 @@ Choose books yourself: hiding swear words doesn't make a grown-up story suitable
 It locks RenTales only: your child can still close it and use the rest of the computer.
 Words aren't simplified: I made the text bigger and friendlier, but left the story as written. If you want hard words rewritten for young readers, I can add that next.
 
+- update 2.6 
+Proof-listen: press M while listening when something sounds wrong. Under Studio → Proof-listen you can add notes, replay each spot and save the list. Turn the spelling checker Off in Settings first, or it may fix your mistakes before you hear them.
+Social clips: highlight a quote, then open Studio → Make a video. It makes a tall video with a voice and word-by-word captions.
+Book trailers: in the same place, choose Book trailer and type one line per row. Books without a built-in cover need you to choose a picture.
+Sticker chart: in kids mode, finishing a story wins a sticker, up to one per story per day. Tap Stickers to see them.
 
-
+## How to update
+Download latest Setup for fresh install or Download single update file 
+extreact update and move to main folder 
+click update. then Y
 
 - RenTales is free. If you enjoy it, you can support it with the Donate button.
 
