@@ -113,6 +113,23 @@ World accents     10 speakers, including Australian, South African and Indian
 European accents (experimental)    7 voices
 Extra storytellers    Cori, Kristin, Norman
 
+2.8
+Studio now has a Video director in place of the old video maker. It's saved in your folder, still as 1.7, so close RenTales and open it again.
+
+How to use it
+
+Open your book, then press Studio and Video director.
+Type what you want, such as "a spooky 20 second TikTok for my book".
+Press ✨ Direct my video.
+Pick an opening line, change any scene, and add your own pictures or clips.
+Press Preview, then Make the video.
+
+What you get
+
+Six formats: hook and quote, POV, 5 stages, 3 reasons, text chat story and cliffhanger.
+Editing effects: words that pop as they're spoken, zooms, flashes, shake, moving backgrounds, music and sound effects.
+A post kit: title, caption and hashtags ready to copy.
+
 ## How to update
 Download latest Setup for fresh install or Download single update file 
 extreact update and move to main folder 
